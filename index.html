@@ -1,734 +1,1521 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Arctic Air Care provides professional AC repair, installation, gas filling, and maintenance services in Islamabad, Rawalpindi, and nearby areas. Call or WhatsApp us for fast, reliable service.">
-  <title>Arctic Air Care | AC Repair, Installation & Service in Islamabad & Rawalpindi</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <!-- Top Bar -->
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <div class="topbar-left">
-        <a href="tel:+923001234567" class="topbar-link"><i class="fa-solid fa-phone"></i><span>+92 300 1234567</span></a>
-        <a href="mailto:info@arcticaircare.pk" class="topbar-link"><i class="fa-solid fa-envelope"></i><span>info@arcticaircare.pk</span></a>
-        <span class="topbar-link hide-mobile"><i class="fa-solid fa-location-dot"></i><span>Islamabad & Rawalpindi</span></span>
-      </div>
-      <div class="topbar-right">
-        <span class="topbar-badge"><i class="fa-solid fa-clock"></i> 24/7 Service Available</span>
-      </div>
-    </div>
-  </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="AC repair, installation and gas filling, plus fridge, washing machine and microwave repair in Islamabad & Rawalpindi. Call or WhatsApp for same-day service."
+    />
+    <title>
+      Arctic Air Care | AC & Appliance Repair in Islamabad & Rawalpindi
+    </title>
 
-  <!-- Header / Navbar -->
-  <header class="header" id="header">
-    <div class="container nav">
-      <a class="brand" href="#home" aria-label="Arctic Air Care home">
-        <span class="brand-icon"><i class="fa-solid fa-snowflake"></i></span>
-        <span class="brand-text">
-          <span class="brand-name">Arctic <span class="accent">Air Care</span></span>
-          <span class="brand-tagline">Cooling & Comfort Experts</span>
-        </span>
-      </a>
-
-      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav class="nav-menu" id="navMenu">
-        <ul class="nav-list">
-          <li><a class="nav-link" href="#home">Home</a></li>
-          <li><a class="nav-link" href="#services">Services</a></li>
-          <li><a class="nav-link" href="#about">About</a></li>
-          <li><a class="nav-link" href="#areas">Areas</a></li>
-          <li><a class="nav-link" href="#reviews">Reviews</a></li>
-          <li><a class="nav-link" href="#faq">FAQs</a></li>
-          <li><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
-        <a class="btn btn-primary nav-cta" href="tel:+923001234567"><i class="fa-solid fa-phone"></i> Call Now</a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- Hero -->
-  <section class="hero" id="home">
-    <div class="hero-glow hero-glow-1"></div>
-    <div class="hero-glow hero-glow-2"></div>
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <p class="eyebrow"><span class="eyebrow-line"></span><i class="fa-solid fa-snowflake"></i> Trusted AC Experts in Islamabad & Rawalpindi</p>
-        <h1>Reliable <span class="text-gradient">AC Service, Repair</span> & Installation</h1>
-        <p class="hero-lead">
-          Fast, professional air conditioning solutions for homes and businesses across Islamabad, Rawalpindi, and nearby cities. From new installations to gas refilling and emergency repairs &mdash; we keep your space cool and comfortable all year round.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" href="tel:+923001234567">
-            <i class="fa-solid fa-phone"></i> Call 0300 1234567
-          </a>
-          <a class="btn btn-outline btn-lg" href="https://wa.me/923001234567?text=Hello%20Arctic%20Air%20Care%2C%20I%20need%20AC%20service." target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
-          </a>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <a href="tel:+923001234567" class="topbar-link"
+            ><i class="fa-solid fa-phone"></i><span>+92 300 1234567</span></a
+          >
+          <a href="mailto:info@arcticaircare.pk" class="topbar-link"
+            ><i class="fa-solid fa-envelope"></i
+            ><span>info@arcticaircare.pk</span></a
+          >
+          <span class="topbar-link hide-mobile"
+            ><i class="fa-solid fa-location-dot"></i
+            ><span>Islamabad & Rawalpindi</span></span
+          >
         </div>
-        <div class="hero-trust">
-          <div class="trust-item"><i class="fa-solid fa-circle-check"></i><span>Same-Day Service</span></div>
-          <div class="trust-item"><i class="fa-solid fa-circle-check"></i><span>Skilled Technicians</span></div>
-          <div class="trust-item"><i class="fa-solid fa-circle-check"></i><span>Fair & Transparent Pricing</span></div>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="hero-image-card">
-          <div class="hero-image-wrap">
-            <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1000&q=80" alt="Professional AC technician servicing an air conditioner" class="hero-image" loading="eager">
-            <div class="hero-image-overlay"></div>
-          </div>
-          <div class="floating-card floating-card-rating">
-            <div class="floating-stars">
-              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-            </div>
-            <p class="floating-title">Trusted by Customers</p>
-            <p class="floating-sub">Quality service you can rely on</p>
-          </div>
-          <div class="floating-card floating-card-experience">
-            <div class="floating-icon"><i class="fa-solid fa-headset"></i></div>
-            <div>
-              <p class="floating-title">24/7 Support</p>
-              <p class="floating-sub">We're just a call away</p>
-            </div>
-          </div>
+        <div class="topbar-right">
+          <span class="topbar-badge"
+            ><i class="fa-solid fa-clock"></i> 24/7 Service Available</span
+          >
         </div>
       </div>
     </div>
-    <a class="scroll-indicator" href="#services" aria-label="Scroll to services">
-      <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
-      <span>Scroll Down</span>
-    </a>
-  </section>
-  <!-- Quick Stats Bar -->
-  <div class="stats-bar">
-    <div class="container stats-grid">
-      <div class="stat-item">
-        <div class="stat-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-        <div class="stat-content">
-          <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
-          <p class="stat-label">Jobs Completed</p>
-        </div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-icon"><i class="fa-solid fa-face-smile"></i></div>
-        <div class="stat-content">
-          <span class="stat-number" data-target="450">0</span><span class="stat-suffix">+</span>
-          <p class="stat-label">Happy Customers</p>
-        </div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-icon"><i class="fa-solid fa-user-gear"></i></div>
-        <div class="stat-content">
-          <span class="stat-number" data-target="15">0</span><span class="stat-suffix">+</span>
-          <p class="stat-label">Expert Technicians</p>
-        </div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-icon"><i class="fa-solid fa-location-dot"></i></div>
-        <div class="stat-content">
-          <span class="stat-number" data-target="25">0</span><span class="stat-suffix">+</span>
-          <p class="stat-label">Areas Covered</p>
-        </div>
-      </div>
-    </div>
-  </div>
 
-  <!-- Services -->
-  <section class="section section-alt" id="services">
-    <div class="container">
-      <div class="section-heading">
-        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span><i class="fa-solid fa-snowflake"></i> Our Services<span class="eyebrow-line"></span></p>
-        <h2>Complete <span class="text-gradient">Air Conditioning</span> Solutions</h2>
-        <p class="section-lead">From quick fixes to full installations, we handle every AC need with care, skill, and the right tools for the job.</p>
-      </div>
-
-      <div class="services-grid">
-        <article class="service-card">
-          <div class="service-icon"><i class="fa-solid fa-wind"></i></div>
-          <h3>AC Repair & Troubleshooting</h3>
-          <p>We diagnose and fix cooling issues, unusual noises, water leakage, electrical faults, and more for all AC types.</p>
-          <a class="card-link" href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20AC%20repair%20service." target="_blank" rel="noopener">Book Now <i class="fa-solid fa-arrow-right"></i></a>
-        </article>
-
-        <article class="service-card">
-          <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-          <h3>AC Installation & Setup</h3>
-          <p>Professional mounting, piping, wiring, and testing for new split, inverter, and window AC units to ensure peak performance.</p>
-          <a class="card-link" href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20AC%20installation%20service." target="_blank" rel="noopener">Book Now <i class="fa-solid fa-arrow-right"></i></a>
-        </article>
-
-        <article class="service-card">
-          <div class="service-icon"><i class="fa-solid fa-gauge-high"></i></div>
-          <h3>AC Gas Refilling</h3>
-          <p>Accurate refrigerant charging (R32, R410a, R22) with leak detection and pressure testing for efficient cooling and heating.</p>
-          <a class="card-link" href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20AC%20gas%20refilling." target="_blank" rel="noopener">Book Now <i class="fa-solid fa-arrow-right"></i></a>
-        </article>
-
-        <article class="service-card">
-          <div class="service-icon"><i class="fa-solid fa-broom"></i></div>
-          <h3>AC Deep Cleaning & Service</h3>
-          <p>Complete indoor and outdoor unit cleaning to remove dust, mold, and buildup &mdash; improving airflow and air quality.</p>
-          <a class="card-link" href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20AC%20cleaning%20service." target="_blank" rel="noopener">Book Now <i class="fa-solid fa-arrow-right"></i></a>
-        </article>
-
-        <article class="service-card">
-          <div class="service-icon"><i class="fa-solid fa-microchip"></i></div>
-          <h3>Inverter AC & PCB Repair</h3>
-          <p>Expert repair for inverter boards, PCB cards, sensors, and control modules to restore smart cooling performance.</p>
-          <a class="card-link" href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20inverter%20AC%20%2F%20PCB%20repair." target="_blank" rel="noopener">Book Now <i class="fa-solid fa-arrow-right"></i></a>
-        </article>
-
-        <article class="service-card">
-          <div class="service-icon"><i class="fa-solid fa-toolbox"></i></div>
-          <h3>Maintenance & Tune-Ups</h3>
-          <p>Preventive maintenance plans to keep your AC running smoothly, reduce breakdowns, and extend the life of your unit.</p>
-          <a class="card-link" href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20AC%20maintenance%20service." target="_blank" rel="noopener">Book Now <i class="fa-solid fa-arrow-right"></i></a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- About / Why Choose Us -->
-  <section class="section" id="about">
-    <div class="container about-grid">
-      <div class="about-media">
-        <div class="about-image-main">
-          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=80" alt="AC technician performing maintenance" loading="lazy">
-        </div>
-        <div class="about-image-secondary">
-          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=700&q=80" alt="Clean and comfortable living room with air conditioning" loading="lazy">
-        </div>
-        <div class="about-badge">
-          <span class="about-badge-number">24/7</span>
-          <span class="about-badge-text">Emergency<br>Support</span>
-        </div>
-      </div>
-
-      <div class="about-content">
-        <p class="eyebrow"><span class="eyebrow-line"></span><i class="fa-solid fa-snowflake"></i> Why Choose Us</p>
-        <h2>Your Comfort Is Our <span class="text-gradient">Priority</span></h2>
-        <p class="about-lead">
-          Arctic Air Care is a trusted name for air conditioning services in Islamabad and Rawalpindi. We combine skilled workmanship with honest pricing and prompt response times to deliver a hassle-free experience every time.
-        </p>
-        <p class="about-text">
-          Whether you need a quick repair, a new AC installation, or routine maintenance, our technicians arrive prepared and treat your home or office with respect. We understand local weather conditions, power fluctuations, and building layouts &mdash; so we fix problems right the first time.
-        </p>
-
-        <div class="feature-list">
-          <div class="feature-item">
-            <div class="feature-icon"><i class="fa-solid fa-user-check"></i></div>
-            <div>
-              <h4>Trained & Verified Technicians</h4>
-              <p>Experienced professionals who know all major AC brands and models.</p>
-            </div>
-          </div>
-          <div class="feature-item">
-            <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
-            <div>
-              <h4>Fast Same-Day Response</h4>
-              <p>We value your time and aim to resolve most issues in a single visit.</p>
-            </div>
-          </div>
-          <div class="feature-item">
-            <div class="feature-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
-            <div>
-              <h4>Honest, Upfront Pricing</h4>
-              <p>No hidden charges. You get a clear estimate before work begins.</p>
-            </div>
-          </div>
-          <div class="feature-item">
-            <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
-            <div>
-              <h4>Quality Workmanship</h4>
-              <p>We use proper tools and quality parts for lasting results.</p>
-            </div>
-          </div>
-        </div>
-
-        <a class="btn btn-primary" href="#contact"><i class="fa-solid fa-calendar-check"></i> Book a Service</a>
-      </div>
-    </div>
-  </section>
-  <!-- Process / How It Works -->
-  <section class="section section-alt" id="process">
-    <div class="container">
-      <div class="section-heading">
-        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span><i class="fa-solid fa-snowflake"></i> How It Works<span class="eyebrow-line"></span></p>
-        <h2>Book Your Service in <span class="text-gradient">3 Easy Steps</span></h2>
-        <p class="section-lead">Getting your AC fixed or serviced is simple. Reach out, schedule, and relax &mdash; we'll handle the rest.</p>
-      </div>
-
-      <div class="process-grid">
-        <div class="process-card">
-          <div class="process-step">01</div>
-          <div class="process-icon"><i class="fa-solid fa-phone-volume"></i></div>
-          <h3>Contact Us</h3>
-          <p>Call or WhatsApp us and tell us about your AC issue or service requirement.</p>
-        </div>
-        <div class="process-connector" aria-hidden="true"><i class="fa-solid fa-chevron-right"></i></div>
-        <div class="process-card">
-          <div class="process-step">02</div>
-          <div class="process-icon"><i class="fa-solid fa-calendar-days"></i></div>
-          <h3>Schedule a Visit</h3>
-          <p>Pick a convenient time. Our team confirms your booking and arrives on schedule.</p>
-        </div>
-        <div class="process-connector" aria-hidden="true"><i class="fa-solid fa-chevron-right"></i></div>
-        <div class="process-card">
-          <div class="process-step">03</div>
-          <div class="process-icon"><i class="fa-solid fa-circle-check"></i></div>
-          <h3>Relax & Stay Cool</h3>
-          <p>Our technician fixes the problem efficiently so you can enjoy cool comfort again.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Brands We Service -->
-  <section class="section" id="brands">
-    <div class="container">
-      <div class="section-heading">
-        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span><i class="fa-solid fa-snowflake"></i> Brands We Handle<span class="eyebrow-line"></span></p>
-        <h2>We Service <span class="text-gradient">All Major AC Brands</span></h2>
-        <p class="section-lead">Our technicians are experienced with a wide range of local and international air conditioner brands.</p>
-      </div>
-
-      <div class="brands-grid">
-        <div class="brand-pill"><i class="fa-solid fa-snowflake"></i><span>Gree</span></div>
-        <div class="brand-pill"><i class="fa-solid fa-snowflake"></i><span>Haier</span></div>
-        <div class="brand-pill"><i class="fa-solid fa-snowflake"></i><span>Dawlance</span></div>
-        <div class="brand-pill"><i class="fa-solid fa-snowflake"></i><span>Orient</span></div>
-        <div class="brand-pill"><i class="fa-solid fa-snowflake"></i><span>Kenwood</span></div>
-        <div class="brand-pill"><i class="fa-solid fa-snowflake"></i><span>Samsung</span></div>
-        <div class="brand-pill"><i class="fa-solid fa-snowflake"></i><span>LG</span></div>
-        <div class="brand-pill"><i class="fa-solid fa-snowflake"></i><span>Mitsubishi</span></div>
-        <div class="brand-pill"><i class="fa-solid fa-snowflake"></i><span>Panasonic</span></div>
-        <div class="brand-pill"><i class="fa-solid fa-snowflake"></i><span>TCL</span></div>
-        <div class="brand-pill"><i class="fa-solid fa-snowflake"></i><span>Midea</span></div>
-        <div class="brand-pill"><i class="fa-solid fa-snowflake"></i><span>Changhong Ruba</span></div>
-      </div>
-      <p class="brands-note">And many more. Don't see your brand? <a href="tel:+923001234567" class="inline-link">Give us a call</a> &mdash; we can likely help.</p>
-    </div>
-  </section>
-
-  <!-- Coverage Areas -->
-  <section class="section section-alt" id="areas">
-    <div class="container areas-grid">
-      <div class="areas-content">
-        <p class="eyebrow"><span class="eyebrow-line"></span><i class="fa-solid fa-snowflake"></i> Service Areas</p>
-        <h2>Serving <span class="text-gradient">Islamabad, Rawalpindi</span> & Nearby Cities</h2>
-        <p class="about-lead">
-          Our mobile AC technicians cover a wide range of locations across the twin cities and surrounding areas. Wherever you are, fast and reliable service is just one call away.
-        </p>
-        <ul class="areas-list">
-          <li><i class="fa-solid fa-location-dot"></i><span>Islamabad (All Sectors)</span></li>
-          <li><i class="fa-solid fa-location-dot"></i><span>Rawalpindi</span></li>
-          <li><i class="fa-solid fa-location-dot"></i><span>Bahria Town</span></li>
-          <li><i class="fa-solid fa-location-dot"></i><span>DHA Islamabad</span></li>
-          <li><i class="fa-solid fa-location-dot"></i><span>Gulberg Greens</span></li>
-          <li><i class="fa-solid fa-location-dot"></i><span>F-Sectors (F-6 to F-11)</span></li>
-          <li><i class="fa-solid fa-location-dot"></i><span>G-Sectors (G-5 to G-15)</span></li>
-          <li><i class="fa-solid fa-location-dot"></i><span>I-Sectors (I-8 to I-14)</span></li>
-          <li><i class="fa-solid fa-location-dot"></i><span>E-Sectors (E-7, E-11)</span></li>
-          <li><i class="fa-solid fa-location-dot"></i><span>PWD & Soan Garden</span></li>
-          <li><i class="fa-solid fa-location-dot"></i><span>Chaklala Scheme</span></li>
-          <li><i class="fa-solid fa-location-dot"></i><span>Wah Cantt & Taxila</span></li>
-        </ul>
-        <p class="areas-note"><i class="fa-solid fa-circle-info"></i> Not sure if we cover your area? <a href="tel:+923001234567" class="inline-link">Call us</a> and we'll confirm.</p>
-      </div>
-
-      <div class="areas-visual">
-        <div class="areas-card">
-          <div class="areas-card-header">
-            <div class="areas-card-icon"><i class="fa-solid fa-map-location-dot"></i></div>
-            <div>
-              <h3>Fast Local Response</h3>
-              <p>Technicians near you</p>
-            </div>
-          </div>
-          <div class="areas-highlights">
-            <div class="area-highlight">
-              <span class="area-highlight-icon"><i class="fa-solid fa-clock"></i></span>
-              <div>
-                <h4>Same-Day Visits</h4>
-                <p>Quick scheduling for urgent AC problems across the twin cities.</p>
-              </div>
-            </div>
-            <div class="area-highlight">
-              <span class="area-highlight-icon"><i class="fa-solid fa-house-chimney"></i></span>
-              <div>
-                <h4>Homes & Offices</h4>
-                <p>We handle residential apartments, houses, and commercial spaces.</p>
-              </div>
-            </div>
-            <div class="area-highlight">
-              <span class="area-highlight-icon"><i class="fa-solid fa-truck-fast"></i></span>
-              <div>
-                <h4>Fully Equipped</h4>
-                <p>Our team arrives with the tools and parts needed to get the job done.</p>
-              </div>
-            </div>
-          </div>
-          <a class="btn btn-primary btn-block" href="https://wa.me/923001234567?text=Hello%2C%20I%20want%20to%20book%20an%20AC%20service." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Book on WhatsApp</a>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- Testimonials -->
-  <section class="section" id="reviews">
-    <div class="container">
-      <div class="section-heading-row">
-        <div>
-          <p class="eyebrow"><span class="eyebrow-line"></span><i class="fa-solid fa-snowflake"></i> Customer Reviews</p>
-          <h2>What Our <span class="text-gradient">Clients Say</span></h2>
-          <p class="section-lead section-lead-left">Real feedback from customers who trusted us with their AC comfort.</p>
-        </div>
-        <div class="slider-controls">
-          <button class="slider-btn" id="testimonialPrev" aria-label="Previous review"><i class="fa-solid fa-arrow-left"></i></button>
-          <button class="slider-btn" id="testimonialNext" aria-label="Next review"><i class="fa-solid fa-arrow-right"></i></button>
-        </div>
-      </div>
-
-      <div class="testimonial-viewport">
-        <div class="testimonial-track" id="testimonialTrack">
-          <article class="testimonial-card">
-            <div class="testimonial-stars">
-              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-            </div>
-            <p class="testimonial-text">"Very professional service. The technician arrived on time, diagnosed the issue quickly, and fixed my AC cooling problem in one visit. Highly recommended!"</p>
-            <div class="testimonial-author">
-              <div class="author-avatar">AK</div>
-              <div>
-                <h4>Ahmed Khan</h4>
-                <p>Islamabad, F-10</p>
-              </div>
-            </div>
-          </article>
-
-          <article class="testimonial-card">
-            <div class="testimonial-stars">
-              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-            </div>
-            <p class="testimonial-text">"Booked them for AC installation and gas refilling. The work was clean, the pricing was fair, and the team was very polite. Will definitely call again."</p>
-            <div class="testimonial-author">
-              <div class="author-avatar">SR</div>
-              <div>
-                <h4>Sara Raza</h4>
-                <p>Rawalpindi</p>
-              </div>
-            </div>
-          </article>
-
-          <article class="testimonial-card">
-            <div class="testimonial-stars">
-              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
-            </div>
-            <p class="testimonial-text">"My inverter AC was not cooling properly. They checked everything thoroughly, fixed the gas leak, and now it's working perfectly. Great experience overall."</p>
-            <div class="testimonial-author">
-              <div class="author-avatar">UM</div>
-              <div>
-                <h4>Usman Malik</h4>
-                <p>Bahria Town</p>
-              </div>
-            </div>
-          </article>
-
-          <article class="testimonial-card">
-            <div class="testimonial-stars">
-              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-            </div>
-            <p class="testimonial-text">"Prompt response and honest advice. They didn't try to upsell unnecessary parts and explained the problem clearly. This is the kind of service you can trust."</p>
-            <div class="testimonial-author">
-              <div class="author-avatar">HN</div>
-              <div>
-                <h4>Hira Noor</h4>
-                <p>Gulberg Greens</p>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-
-      <div class="testimonial-dots" id="testimonialDots" aria-label="Testimonial navigation"></div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section section-alt" id="faq">
-    <div class="container faq-grid">
-      <div class="faq-intro">
-        <p class="eyebrow"><span class="eyebrow-line"></span><i class="fa-solid fa-snowflake"></i> FAQs</p>
-        <h2>Frequently Asked <span class="text-gradient">Questions</span></h2>
-        <p class="about-lead">Got questions about our AC services? Here are some quick answers. If you need more help, we're just a message away.</p>
-        <div class="faq-contact-card">
-          <div class="faq-contact-icon"><i class="fa-solid fa-headset"></i></div>
-          <div>
-            <h4>Still have a question?</h4>
-            <p>Call or WhatsApp us anytime for friendly support.</p>
-          </div>
-          <a class="btn btn-primary btn-sm" href="tel:+923001234567">Call Now</a>
-        </div>
-      </div>
-
-      <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <span>Which areas do you serve?</span>
-            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
-          </button>
-          <div class="faq-answer">
-            <div class="faq-answer-inner">
-              <p>We provide AC services across Islamabad, Rawalpindi, Bahria Town, DHA, Gulberg, and many nearby areas. If you're unsure whether we cover your location, just give us a call or send a WhatsApp message.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <span>Do you offer same-day AC repair?</span>
-            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
-          </button>
-          <div class="faq-answer">
-            <div class="faq-answer-inner">
-              <p>Yes, we aim to provide same-day service whenever possible. For urgent issues, contact us early and we'll do our best to send a technician to you as quickly as we can.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <span>What types of air conditioners do you service?</span>
-            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
-          </button>
-          <div class="faq-answer">
-            <div class="faq-answer-inner">
-              <p>We handle split ACs, inverter ACs, window ACs, floor standing units, and cassette ACs. Our team works with most major brands and models used in homes and offices.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <span>How do I know if my AC needs gas refilling?</span>
-            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
-          </button>
-          <div class="faq-answer">
-            <div class="faq-answer-inner">
-              <p>Common signs include weak cooling, the AC running for long periods without reaching the set temperature, ice on the pipes, or hissing sounds. Our technician can check pressure levels and confirm if a refill or leak repair is needed.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <span>How can I book a service?</span>
-            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
-          </button>
-          <div class="faq-answer">
-            <div class="faq-answer-inner">
-              <p>Booking is easy. You can call us directly, send a WhatsApp message, or fill out the contact form on this page. We'll confirm your appointment and arrange a convenient visit time.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact / CTA -->
-  <section class="section contact-section" id="contact">
-    <div class="container contact-grid">
-      <div class="contact-info">
-        <p class="eyebrow"><span class="eyebrow-line"></span><i class="fa-solid fa-snowflake"></i> Get In Touch</p>
-        <h2>Let's Get Your AC <span class="text-gradient">Back to Perfect</span></h2>
-        <p class="about-lead">Need a repair, installation, or routine service? Reach out today and our friendly team will take care of the rest.</p>
-
-        <div class="contact-cards">
-          <a class="contact-card" href="tel:+923001234567">
-            <div class="contact-card-icon"><i class="fa-solid fa-phone"></i></div>
-            <div>
-              <h4>Call Us</h4>
-              <p>+92 300 1234567</p>
-              <span class="contact-card-note">Tap to call now</span>
-            </div>
-          </a>
-          <a class="contact-card" href="https://wa.me/923001234567?text=Hello%20Arctic%20Air%20Care%2C%20I%20need%20AC%20service." target="_blank" rel="noopener">
-            <div class="contact-card-icon contact-card-icon-wa"><i class="fa-brands fa-whatsapp"></i></div>
-            <div>
-              <h4>WhatsApp</h4>
-              <p>+92 300 1234567</p>
-              <span class="contact-card-note">Chat with us instantly</span>
-            </div>
-          </a>
-          <div class="contact-card">
-            <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
-            <div>
-              <h4>Service Area</h4>
-              <p>Islamabad, Rawalpindi & Nearby</p>
-              <span class="contact-card-note">Home & office visits</span>
-            </div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-card-icon"><i class="fa-solid fa-clock"></i></div>
-            <div>
-              <h4>Working Hours</h4>
-              <p>Open 24/7</p>
-              <span class="contact-card-note">Emergency support available</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="contact-form-wrap">
-        <form class="contact-form" id="contactForm">
-          <h3>Request a Callback</h3>
-          <p class="form-sub">Fill in your details and we'll get back to you shortly.</p>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">Full Name</label>
-              <input type="text" id="name" name="name" placeholder="Your name" required>
-            </div>
-            <div class="form-group">
-              <label for="phone">Phone Number</label>
-              <input type="tel" id="phone" name="phone" placeholder="03XX XXXXXXX" required>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="service">Service Needed</label>
-            <select id="service" name="service" required>
-              <option value="" disabled selected>Select a service</option>
-              <option value="AC Repair">AC Repair & Troubleshooting</option>
-              <option value="AC Installation">AC Installation & Setup</option>
-              <option value="AC Gas Refilling">AC Gas Refilling</option>
-              <option value="AC Cleaning">AC Deep Cleaning & Service</option>
-              <option value="Inverter/PCB Repair">Inverter AC / PCB Repair</option>
-              <option value="Maintenance">Maintenance & Tune-Up</option>
-              <option value="Other">Other</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="location">Your Area / Location</label>
-            <input type="text" id="location" name="location" placeholder="e.g. G-11, Islamabad">
-          </div>
-
-          <div class="form-group">
-            <label for="message">Message (Optional)</label>
-            <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about the issue..."></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-primary btn-block btn-lg">
-            <i class="fa-brands fa-whatsapp"></i> Send via WhatsApp
-          </button>
-          <p class="form-note"><i class="fa-solid fa-lock"></i> Your information is only used to respond to your request.</p>
-        </form>
-      </div>
-    </div>
-  </section>
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <a class="brand brand-footer" href="#home" aria-label="Arctic Air Care home">
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+      <div class="container nav">
+        <a class="brand" href="#home" aria-label="Arctic Air Care home">
           <span class="brand-icon"><i class="fa-solid fa-snowflake"></i></span>
           <span class="brand-text">
-            <span class="brand-name">Arctic <span class="accent">Air Care</span></span>
-            <span class="brand-tagline">Cooling & Comfort Experts</span>
+            <span class="brand-name"
+              >Arctic <span class="accent">Air Care</span></span
+            >
+            <span class="brand-tagline">AC & Home Appliance Experts</span>
           </span>
         </a>
-        <p class="footer-about">Professional AC repair, installation, and maintenance services for homes and businesses in Islamabad, Rawalpindi, and surrounding areas. Your comfort is our priority.</p>
-        <div class="footer-socials">
-          <a href="https://www.facebook.com/" class="social-link" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://www.instagram.com/" class="social-link" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
-          <a href="https://wa.me/923001234567" class="social-link" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#home">Home</a></li>
+            <li><a class="nav-link" href="#services">Services</a></li>
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#areas">Areas</a></li>
+            <li><a class="nav-link" href="#reviews">Reviews</a></li>
+            <li><a class="nav-link" href="#faq">FAQs</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <a class="btn btn-primary nav-cta" href="tel:+923001234567"
+            ><i class="fa-solid fa-phone"></i> Call Now</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span
+            ><i class="fa-solid fa-snowflake"></i> Trusted AC & Appliance
+            Experts in Islamabad & Rawalpindi
+          </p>
+          <h1>
+            Reliable
+            <span class="text-gradient">AC & Home Appliance</span> Repair
+          </h1>
+          <p class="hero-lead">
+            Fast, professional repair and service for air conditioners,
+            refrigerators, washing machines, microwaves and more across
+            Islamabad, Rawalpindi, and nearby cities. From new AC installations
+            to emergency appliance repairs &mdash; we keep your home running
+            smoothly all year round.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="tel:+923001234567">
+              <i class="fa-solid fa-phone"></i> Call 0300 1234567
+            </a>
+            <a
+              class="btn btn-outline btn-lg"
+              href="https://wa.me/923001234567?text=Hello%20Arctic%20Air%20Care%2C%20I%20need%20a%20repair%20service."
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+            </a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item">
+              <i class="fa-solid fa-circle-check"></i
+              ><span>Same-Day Service</span>
+            </div>
+            <div class="trust-item">
+              <i class="fa-solid fa-circle-check"></i
+              ><span>Skilled Technicians</span>
+            </div>
+            <div class="trust-item">
+              <i class="fa-solid fa-circle-check"></i
+              ><span>Fair & Transparent Pricing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <div class="hero-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1000&q=80"
+                alt="Professional technician repairing a home appliance"
+                class="hero-image"
+                loading="eager"
+              />
+              <div class="hero-image-overlay"></div>
+            </div>
+            <div class="floating-card floating-card-rating">
+              <div class="floating-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="floating-title">Trusted by Customers</p>
+              <p class="floating-sub">Quality service you can rely on</p>
+            </div>
+            <div class="floating-card floating-card-experience">
+              <div class="floating-icon">
+                <i class="fa-solid fa-headset"></i>
+              </div>
+              <div>
+                <p class="floating-title">24/7 Support</p>
+                <p class="floating-sub">We're just a call away</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a
+        class="scroll-indicator"
+        href="#services"
+        aria-label="Scroll to services"
+      >
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+        <span>Scroll Down</span>
+      </a>
+    </section>
+    <!-- Quick Stats Bar -->
+    <div class="stats-bar">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <div class="stat-icon">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+          </div>
+          <div class="stat-content">
+            <span class="stat-number" data-target="500">0</span
+            ><span class="stat-suffix">+</span>
+            <p class="stat-label">Jobs Completed</p>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-face-smile"></i></div>
+          <div class="stat-content">
+            <span class="stat-number" data-target="450">0</span
+            ><span class="stat-suffix">+</span>
+            <p class="stat-label">Happy Customers</p>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-user-gear"></i></div>
+          <div class="stat-content">
+            <span class="stat-number" data-target="15">0</span
+            ><span class="stat-suffix">+</span>
+            <p class="stat-label">Expert Technicians</p>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div class="stat-content">
+            <span class="stat-number" data-target="25">0</span
+            ><span class="stat-suffix">+</span>
+            <p class="stat-label">Areas Covered</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-center">
+            <span class="eyebrow-line"></span
+            ><i class="fa-solid fa-snowflake"></i> Our Services<span
+              class="eyebrow-line"
+            ></span>
+          </p>
+          <h2>
+            Complete
+            <span class="text-gradient">AC & Home Appliance</span> Solutions
+          </h2>
+          <p class="section-lead">
+            From AC installation to fridge, washing machine and microwave
+            repair, we handle every job with care, skill, and the right tools.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-wind"></i></div>
+            <h3>AC Repair & Troubleshooting</h3>
+            <p>
+              We diagnose and fix cooling issues, unusual noises, water leakage,
+              electrical faults, and more for all AC types.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20AC%20repair%20service."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+            </div>
+            <h3>AC Installation & Setup</h3>
+            <p>
+              Professional mounting, piping, wiring, and testing for new split,
+              inverter, and window AC units to ensure peak performance.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20AC%20installation%20service."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-gauge-high"></i>
+            </div>
+            <h3>AC Gas Refilling</h3>
+            <p>
+              Accurate refrigerant charging (R32, R410a, R22) with leak
+              detection and pressure testing for efficient cooling and heating.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20AC%20gas%20refilling."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-broom"></i></div>
+            <h3>AC Deep Cleaning & Service</h3>
+            <p>
+              Complete indoor and outdoor unit cleaning to remove dust, mold,
+              and buildup &mdash; improving airflow and air quality.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20AC%20cleaning%20service."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3>Inverter AC & PCB Repair</h3>
+            <p>
+              Expert repair for inverter boards, PCB cards, sensors, and control
+              modules to restore smart cooling performance.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20inverter%20AC%20%2F%20PCB%20repair."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-toolbox"></i></div>
+            <h3>Maintenance & Tune-Ups</h3>
+            <p>
+              Preventive maintenance plans to keep your AC running smoothly,
+              reduce breakdowns, and extend the life of your unit.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20AC%20maintenance%20service."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-snowflake"></i>
+            </div>
+            <h3>Split AC Repair & Service</h3>
+            <p>
+              Complete repair, gas charging, and servicing for all split AC
+              models to keep cooling strong and electricity bills low.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20split%20AC%20service."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-window-maximize"></i>
+            </div>
+            <h3>Window AC Repair & Service</h3>
+            <p>
+              Fixing cooling problems, compressor and fan faults, and water
+              leakage in window AC units, with thorough cleaning included.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20window%20AC%20service."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3>DC Inverter AC Repair</h3>
+            <p>
+              Expert diagnosis and repair of DC inverter ACs, including error
+              codes, compressor issues, and power-saving faults.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20DC%20inverter%20AC%20repair."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-glass-water"></i>
+            </div>
+            <h3>Water Dispenser Repair</h3>
+            <p>
+              Repair and servicing for hot and cold water dispensers, covering
+              cooling failure, heating problems, leakage, and tap issues.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20water%20dispenser%20repair."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-icicles"></i></div>
+            <h3>No Frost Fridge Repair</h3>
+            <p>
+              We fix cooling loss, ice buildup, defrost system faults, and fan
+              or sensor problems in no frost refrigerators.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20no%20frost%20fridge%20repair."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-temperature-arrow-down"></i>
+            </div>
+            <h3>Fridge Repair & Gas Filling</h3>
+            <p>
+              Reliable repair for regular refrigerators, including compressor,
+              thermostat, gas leakage, and cooling problems.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20fridge%20repair."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-soap"></i></div>
+            <h3>Manual Washing Machine Repair</h3>
+            <p>
+              Repair of semi-automatic and manual washers, covering motor,
+              spinner, timer, and drain problems, with quality spare parts.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20manual%20washing%20machine%20repair."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-shirt"></i></div>
+            <h3>Automatic Washing Machine Repair</h3>
+            <p>
+              Expert service for LG, Hitachi, and Haier automatic washers,
+              covering board faults, drainage, spinning, and error codes.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20automatic%20washing%20machine%20repair."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-jug-detergent"></i>
+            </div>
+            <h3>Front Load Washing Machine Repair</h3>
+            <p>
+              Repair for front load automatic washers, including door lock,
+              drum, bearing, water inlet, and leakage problems.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20front%20load%20washing%20machine%20repair."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-fan"></i></div>
+            <h3>Kitchen Range Hood Service</h3>
+            <p>
+              Repair, motor replacement, and deep cleaning of kitchen range
+              hoods for strong suction and a smoke-free kitchen.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20kitchen%20range%20hood%20service."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-fire-burner"></i>
+            </div>
+            <h3>Microwave Oven Repair</h3>
+            <p>
+              Fixing heating failure, turntable, door, and control panel faults
+              in microwave ovens quickly and safely.
+            </p>
+            <a
+              class="card-link"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20need%20microwave%20oven%20repair."
+              target="_blank"
+              rel="noopener"
+              >Book Now <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Why Choose Us -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <div class="about-image-main">
+            <img
+              src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=80"
+              alt="AC technician performing maintenance"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-image-secondary">
+            <img
+              src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=700&q=80"
+              alt="Clean and comfortable living room with air conditioning"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-badge">
+            <span class="about-badge-number">24/7</span>
+            <span class="about-badge-text">Emergency<br />Support</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span
+            ><i class="fa-solid fa-snowflake"></i> Why Choose Us
+          </p>
+          <h2>
+            Your Comfort Is Our <span class="text-gradient">Priority</span>
+          </h2>
+          <p class="about-lead">
+            Arctic Air Care is a trusted name for AC and home appliance services
+            in Islamabad and Rawalpindi. We combine skilled workmanship with
+            honest pricing and prompt response times to deliver a hassle-free
+            experience every time.
+          </p>
+          <p class="about-text">
+            Whether you need an AC installation, a fridge or washing machine
+            repair, or routine maintenance, our technicians arrive prepared and
+            treat your home or office with respect. We understand local power
+            conditions and common appliance faults &mdash; so we fix problems
+            right the first time.
+          </p>
+
+          <div class="feature-list">
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fa-solid fa-user-check"></i>
+              </div>
+              <div>
+                <h4>Trained & Verified Technicians</h4>
+                <p>
+                  Experienced professionals who know all major AC and appliance
+                  brands and models.
+                </p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+              <div>
+                <h4>Fast Same-Day Response</h4>
+                <p>
+                  We value your time and aim to resolve most issues in a single
+                  visit.
+                </p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+              </div>
+              <div>
+                <h4>Honest, Upfront Pricing</h4>
+                <p>
+                  No hidden charges. You get a clear estimate before work
+                  begins.
+                </p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <div>
+                <h4>Quality Workmanship</h4>
+                <p>
+                  We use proper tools and quality parts for lasting results.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <a class="btn btn-primary" href="#contact"
+            ><i class="fa-solid fa-calendar-check"></i> Book a Service</a
+          >
+        </div>
+      </div>
+    </section>
+    <!-- Process / How It Works -->
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-center">
+            <span class="eyebrow-line"></span
+            ><i class="fa-solid fa-snowflake"></i> How It Works<span
+              class="eyebrow-line"
+            ></span>
+          </p>
+          <h2>
+            Book Your Service in <span class="text-gradient">3 Easy Steps</span>
+          </h2>
+          <p class="section-lead">
+            Getting your AC or appliance fixed or serviced is simple. Reach out,
+            schedule, and relax &mdash; we'll handle the rest.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-card">
+            <div class="process-step">01</div>
+            <div class="process-icon">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <h3>Contact Us</h3>
+            <p>
+              Call or WhatsApp us and tell us about your AC or appliance issue
+              or service requirement.
+            </p>
+          </div>
+          <div class="process-connector" aria-hidden="true">
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+          <div class="process-card">
+            <div class="process-step">02</div>
+            <div class="process-icon">
+              <i class="fa-solid fa-calendar-days"></i>
+            </div>
+            <h3>Schedule a Visit</h3>
+            <p>
+              Pick a convenient time. Our team confirms your booking and arrives
+              on schedule.
+            </p>
+          </div>
+          <div class="process-connector" aria-hidden="true">
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+          <div class="process-card">
+            <div class="process-step">03</div>
+            <div class="process-icon">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3>Relax & Stay Cool</h3>
+            <p>
+              Our technician fixes the problem efficiently so you can enjoy cool
+              comfort again.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brands We Service -->
+    <section class="section" id="brands">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-center">
+            <span class="eyebrow-line"></span
+            ><i class="fa-solid fa-snowflake"></i> Brands We Handle<span
+              class="eyebrow-line"
+            ></span>
+          </p>
+          <h2>
+            We Service <span class="text-gradient">All Major Brands</span>
+          </h2>
+          <p class="section-lead">
+            Our technicians are experienced with a wide range of local and
+            international AC and home appliance brands.
+          </p>
+        </div>
+
+        <div class="brands-grid">
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>Gree</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>Haier</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>Dawlance</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>Orient</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>Kenwood</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>Samsung</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>LG</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>Mitsubishi</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>Panasonic</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>TCL</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>Midea</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>Changhong Ruba</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>Hitachi</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>PEL</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>Waves</span>
+          </div>
+          <div class="brand-pill">
+            <i class="fa-solid fa-snowflake"></i><span>Sharp</span>
+          </div>
+        </div>
+        <p class="brands-note">
+          And many more. Don't see your brand?
+          <a href="tel:+923001234567" class="inline-link">Give us a call</a>
+          &mdash; we can likely help.
+        </p>
+      </div>
+    </section>
+
+    <!-- Coverage Areas -->
+    <section class="section section-alt" id="areas">
+      <div class="container areas-grid">
+        <div class="areas-content">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span
+            ><i class="fa-solid fa-snowflake"></i> Service Areas
+          </p>
+          <h2>
+            Serving <span class="text-gradient">Islamabad, Rawalpindi</span> &
+            Nearby Cities
+          </h2>
+          <p class="about-lead">
+            Our mobile AC technicians cover a wide range of locations across the
+            twin cities and surrounding areas. Wherever you are, fast and
+            reliable service is just one call away.
+          </p>
+          <ul class="areas-list">
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span>Islamabad (All Sectors)</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i><span>Rawalpindi</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i><span>Bahria Town</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i><span>DHA Islamabad</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span>Gulberg Greens</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span>F-Sectors (F-6 to F-11)</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span>G-Sectors (G-5 to G-15)</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span>I-Sectors (I-8 to I-14)</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span>E-Sectors (E-7, E-11)</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span>PWD & Soan Garden</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span>Chaklala Scheme</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span>Wah Cantt & Taxila</span>
+            </li>
+          </ul>
+          <p class="areas-note">
+            <i class="fa-solid fa-circle-info"></i> Not sure if we cover your
+            area?
+            <a href="tel:+923001234567" class="inline-link">Call us</a> and
+            we'll confirm.
+          </p>
+        </div>
+
+        <div class="areas-visual">
+          <div class="areas-card">
+            <div class="areas-card-header">
+              <div class="areas-card-icon">
+                <i class="fa-solid fa-map-location-dot"></i>
+              </div>
+              <div>
+                <h3>Fast Local Response</h3>
+                <p>Technicians near you</p>
+              </div>
+            </div>
+            <div class="areas-highlights">
+              <div class="area-highlight">
+                <span class="area-highlight-icon"
+                  ><i class="fa-solid fa-clock"></i
+                ></span>
+                <div>
+                  <h4>Same-Day Visits</h4>
+                  <p>
+                    Quick scheduling for urgent AC problems across the twin
+                    cities.
+                  </p>
+                </div>
+              </div>
+              <div class="area-highlight">
+                <span class="area-highlight-icon"
+                  ><i class="fa-solid fa-house-chimney"></i
+                ></span>
+                <div>
+                  <h4>Homes & Offices</h4>
+                  <p>
+                    We handle residential apartments, houses, and commercial
+                    spaces.
+                  </p>
+                </div>
+              </div>
+              <div class="area-highlight">
+                <span class="area-highlight-icon"
+                  ><i class="fa-solid fa-truck-fast"></i
+                ></span>
+                <div>
+                  <h4>Fully Equipped</h4>
+                  <p>
+                    Our team arrives with the tools and parts needed to get the
+                    job done.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <a
+              class="btn btn-primary btn-block"
+              href="https://wa.me/923001234567?text=Hello%2C%20I%20want%20to%20book%20a%20service."
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-whatsapp"></i> Book on WhatsApp</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Testimonials -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-line"></span
+              ><i class="fa-solid fa-snowflake"></i> Customer Reviews
+            </p>
+            <h2>What Our <span class="text-gradient">Clients Say</span></h2>
+            <p class="section-lead section-lead-left">
+              Real feedback from customers who trusted us with their AC and home
+              appliances.
+            </p>
+          </div>
+          <div class="slider-controls">
+            <button
+              class="slider-btn"
+              id="testimonialPrev"
+              aria-label="Previous review"
+            >
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
+            <button
+              class="slider-btn"
+              id="testimonialNext"
+              aria-label="Next review"
+            >
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonial-viewport">
+          <div class="testimonial-track" id="testimonialTrack">
+            <article class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "Very professional service. The technician arrived on time,
+                diagnosed the issue quickly, and fixed my AC cooling problem in
+                one visit. Highly recommended!"
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">AK</div>
+                <div>
+                  <h4>Ahmed Khan</h4>
+                  <p>Islamabad, F-10</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "Booked them for AC installation and gas refilling. The work was
+                clean, the pricing was fair, and the team was very polite. Will
+                definitely call again."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">SR</div>
+                <div>
+                  <h4>Sara Raza</h4>
+                  <p>Rawalpindi</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star-half-stroke"></i>
+              </div>
+              <p class="testimonial-text">
+                "My inverter AC was not cooling properly. They checked
+                everything thoroughly, fixed the gas leak, and now it's working
+                perfectly. Great experience overall."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">UM</div>
+                <div>
+                  <h4>Usman Malik</h4>
+                  <p>Bahria Town</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "Prompt response and honest advice. They didn't try to upsell
+                unnecessary parts and explained the problem clearly. This is the
+                kind of service you can trust."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">HN</div>
+                <div>
+                  <h4>Hira Noor</h4>
+                  <p>Gulberg Greens</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "My automatic washing machine stopped draining. The technician
+                found the fault fast, replaced the part, and it has worked
+                perfectly since. Very honest pricing too."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">BF</div>
+                <div>
+                  <h4>Bilal Farooq</h4>
+                  <p>Islamabad, G-11</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "Our fridge had stopped cooling. They came the same day, fixed
+                the gas leak, and explained everything clearly. Great service
+                for the price."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">FZ</div>
+                <div>
+                  <h4>Farah Zafar</h4>
+                  <p>Rawalpindi, Chaklala</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div
+          class="testimonial-dots"
+          id="testimonialDots"
+          aria-label="Testimonial navigation"
+        ></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span
+            ><i class="fa-solid fa-snowflake"></i> FAQs
+          </p>
+          <h2>Frequently Asked <span class="text-gradient">Questions</span></h2>
+          <p class="about-lead">
+            Got questions about our AC services? Here are some quick answers. If
+            you need more help, we're just a message away.
+          </p>
+          <div class="faq-contact-card">
+            <div class="faq-contact-icon">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <div>
+              <h4>Still have a question?</h4>
+              <p>Call or WhatsApp us anytime for friendly support.</p>
+            </div>
+            <a class="btn btn-primary btn-sm" href="tel:+923001234567"
+              >Call Now</a
+            >
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Which areas do you serve?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  We provide AC services across Islamabad, Rawalpindi, Bahria
+                  Town, DHA, Gulberg, and many nearby areas. If you're unsure
+                  whether we cover your location, just give us a call or send a
+                  WhatsApp message.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you offer same-day AC repair?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  Yes, we aim to provide same-day service whenever possible. For
+                  urgent issues, contact us early and we'll do our best to send
+                  a technician to you as quickly as we can.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>What types of air conditioners do you service?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  We handle split ACs, inverter ACs, window ACs, floor standing
+                  units, and cassette ACs. Our team works with most major brands
+                  and models used in homes and offices.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How do I know if my AC needs gas refilling?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  Common signs include weak cooling, the AC running for long
+                  periods without reaching the set temperature, ice on the
+                  pipes, or hissing sounds. Our technician can check pressure
+                  levels and confirm if a refill or leak repair is needed.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How can I book a service?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  Booking is easy. You can call us directly, send a WhatsApp
+                  message, or fill out the contact form on this page. We'll
+                  confirm your appointment and arrange a convenient visit time.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span
+            ><i class="fa-solid fa-snowflake"></i> Get In Touch
+          </p>
+          <h2>
+            Let's Get Your Appliance
+            <span class="text-gradient">Back to Perfect</span>
+          </h2>
+          <p class="about-lead">
+            Need a repair, installation, or routine service? Reach out today and
+            our friendly team will take care of the rest.
+          </p>
+
+          <div class="contact-cards">
+            <a class="contact-card" href="tel:+923001234567">
+              <div class="contact-card-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <h4>Call Us</h4>
+                <p>+92 300 1234567</p>
+                <span class="contact-card-note">Tap to call now</span>
+              </div>
+            </a>
+            <a
+              class="contact-card"
+              href="https://wa.me/923001234567?text=Hello%20Arctic%20Air%20Care%2C%20I%20need%20a%20repair%20service."
+              target="_blank"
+              rel="noopener"
+            >
+              <div class="contact-card-icon contact-card-icon-wa">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div>
+                <h4>WhatsApp</h4>
+                <p>+92 300 1234567</p>
+                <span class="contact-card-note">Chat with us instantly</span>
+              </div>
+            </a>
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <h4>Service Area</h4>
+                <p>Islamabad, Rawalpindi & Nearby</p>
+                <span class="contact-card-note">Home & office visits</span>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div>
+                <h4>Working Hours</h4>
+                <p>Open 24/7</p>
+                <span class="contact-card-note"
+                  >Emergency support available</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm">
+            <h3>Request a Callback</h3>
+            <p class="form-sub">
+              Fill in your details and we'll get back to you shortly.
+            </p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="03XX XXXXXXX"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <!-- <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service</option>
+                <option value="AC Repair">AC Repair & Troubleshooting</option>
+                <option value="AC Installation">AC Installation & Setup</option>
+                <option value="AC Gas Refilling">AC Gas Refilling</option>
+                <option value="AC Cleaning">AC Deep Cleaning & Service</option>
+                <option value="Inverter/PCB Repair">
+                  Inverter AC / PCB Repair
+                </option>
+                <option value="Maintenance">Maintenance & Tune-Up</option>
+                <option value="Other">Other</option>
+              </select> -->
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service</option>
+                <optgroup label="Air Conditioners">
+                  <option value="AC Repair">AC Repair & Troubleshooting</option>
+                  <option value="AC Installation">
+                    AC Installation & Setup
+                  </option>
+                  <option value="AC Gas Refilling">AC Gas Refilling</option>
+                  <option value="AC Cleaning">
+                    AC Deep Cleaning & Service
+                  </option>
+                  <option value="Inverter/PCB Repair">
+                    Inverter AC / PCB Repair
+                  </option>
+                  <option value="Maintenance">Maintenance & Tune-Up</option>
+                  <option value="Split AC">Split AC Repair & Service</option>
+                  <option value="Window AC">Window AC Repair & Service</option>
+                  <option value="DC Inverter AC">DC Inverter AC Repair</option>
+                </optgroup>
+                <optgroup label="Refrigeration">
+                  <option value="Water Dispenser">
+                    Water Dispenser Repair
+                  </option>
+                  <option value="No Frost Fridge">
+                    No Frost Fridge Repair
+                  </option>
+                  <option value="Fridge">Fridge Repair & Gas Filling</option>
+                </optgroup>
+                <optgroup label="Washing Machines">
+                  <option value="Manual Washing Machine">
+                    Manual Washing Machine Repair
+                  </option>
+                  <option value="Automatic Washing Machine">
+                    Automatic Washing Machine Repair
+                  </option>
+                  <option value="Front Load Washing Machine">
+                    Front Load Washing Machine Repair
+                  </option>
+                </optgroup>
+                <optgroup label="Kitchen Appliances">
+                  <option value="Kitchen Range Hood">
+                    Kitchen Range Hood Service
+                  </option>
+                  <option value="Microwave Oven">Microwave Oven Repair</option>
+                </optgroup>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="location">Your Area / Location</label>
+              <input
+                type="text"
+                id="location"
+                name="location"
+                placeholder="e.g. G-11, Islamabad"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message (Optional)</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Tell us a bit about the issue..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg">
+              <i class="fa-brands fa-whatsapp"></i> Send via WhatsApp
+            </button>
+            <p class="form-note">
+              <i class="fa-solid fa-lock"></i> Your information is only used to
+              respond to your request.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a
+            class="brand brand-footer"
+            href="#home"
+            aria-label="Arctic Air Care home"
+          >
+            <span class="brand-icon"
+              ><i class="fa-solid fa-snowflake"></i
+            ></span>
+            <span class="brand-text">
+              <span class="brand-name"
+                >Arctic <span class="accent">Air Care</span></span
+              >
+              <span class="brand-tagline">Cooling & Comfort Experts</span>
+            </span>
+          </a>
+          <p class="footer-about">
+            Professional AC and home appliance repair, installation, and
+            maintenance for homes and businesses in Islamabad, Rawalpindi, and
+            surrounding areas. Your comfort is our priority.
+          </p>
+          <div class="footer-socials">
+            <a
+              href="https://www.facebook.com/"
+              class="social-link"
+              aria-label="Facebook"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/"
+              class="social-link"
+              aria-label="Instagram"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a
+              href="https://wa.me/923001234567"
+              class="social-link"
+              aria-label="WhatsApp"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#areas">Service Areas</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">AC Repair & Installation</a></li>
+            <li><a href="#services">AC Gas Refilling</a></li>
+            <li><a href="#services">Inverter AC Repair</a></li>
+            <li><a href="#services">Fridge & Water Dispenser</a></li>
+            <li><a href="#services">Washing Machine Repair</a></li>
+            <li><a href="#services">Microwave & Range Hood</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Contact Info</h4>
+          <ul class="footer-contact">
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+923001234567">+92 300 1234567</a>
+            </li>
+            <li>
+              <i class="fa-brands fa-whatsapp"></i>
+              <a
+                href="https://wa.me/923001234567"
+                target="_blank"
+                rel="noopener"
+                >WhatsApp Us</a
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:info@arcticaircare.pk">info@arcticaircare.pk</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Islamabad & Rawalpindi, Pakistan</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-clock"></i>
+              <span>24/7 Emergency Service</span>
+            </li>
+          </ul>
         </div>
       </div>
 
-      <div class="footer-col">
-        <h4 class="footer-title">Quick Links</h4>
-        <ul class="footer-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#about">About Us</a></li>
-          <li><a href="#areas">Service Areas</a></li>
-          <li><a href="#reviews">Reviews</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>
+            &copy; <span id="currentYear"></span> Arctic Air Care. All Rights
+            Reserved.
+          </p>
+          <p class="footer-bottom-note">Designed with care for your comfort.</p>
+        </div>
       </div>
+    </footer>
 
-      <div class="footer-col">
-        <h4 class="footer-title">Our Services</h4>
-        <ul class="footer-links">
-          <li><a href="#services">AC Repair</a></li>
-          <li><a href="#services">AC Installation</a></li>
-          <li><a href="#services">Gas Refilling</a></li>
-          <li><a href="#services">AC Deep Cleaning</a></li>
-          <li><a href="#services">Inverter / PCB Repair</a></li>
-          <li><a href="#services">Maintenance</a></li>
-        </ul>
-      </div>
+    <!-- Floating Actions -->
+    <a
+      class="float-whatsapp"
+      href="https://wa.me/923001234567?text=Hello%20Arctic%20Air%20Care%2C%20I%20need%20a%20repair%20service."
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat on WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+      <span class="float-tooltip">Chat on WhatsApp</span>
+    </a>
 
-      <div class="footer-col">
-        <h4 class="footer-title">Contact Info</h4>
-        <ul class="footer-contact">
-          <li>
-            <i class="fa-solid fa-phone"></i>
-            <a href="tel:+923001234567">+92 300 1234567</a>
-          </li>
-          <li>
-            <i class="fa-brands fa-whatsapp"></i>
-            <a href="https://wa.me/923001234567" target="_blank" rel="noopener">WhatsApp Us</a>
-          </li>
-          <li>
-            <i class="fa-solid fa-envelope"></i>
-            <a href="mailto:info@arcticaircare.pk">info@arcticaircare.pk</a>
-          </li>
-          <li>
-            <i class="fa-solid fa-location-dot"></i>
-            <span>Islamabad & Rawalpindi, Pakistan</span>
-          </li>
-          <li>
-            <i class="fa-solid fa-clock"></i>
-            <span>24/7 Emergency Service</span>
-          </li>
-        </ul>
-      </div>
-    </div>
+    <a class="float-call" href="tel:+923001234567" aria-label="Call now">
+      <i class="fa-solid fa-phone"></i>
+    </a>
 
-    <div class="footer-bottom">
-      <div class="container footer-bottom-inner">
-        <p>&copy; <span id="currentYear"></span> Arctic Air Care. All Rights Reserved.</p>
-        <p class="footer-bottom-note">Designed with care for your comfort.</p>
-      </div>
-    </div>
-  </footer>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
 
-  <!-- Floating Actions -->
-  <a class="float-whatsapp" href="https://wa.me/923001234567?text=Hello%20Arctic%20Air%20Care%2C%20I%20need%20AC%20service." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-    <i class="fa-brands fa-whatsapp"></i>
-    <span class="float-tooltip">Chat on WhatsApp</span>
-  </a>
-
-  <a class="float-call" href="tel:+923001234567" aria-label="Call now">
-    <i class="fa-solid fa-phone"></i>
-  </a>
-
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">
-    <i class="fa-solid fa-arrow-up"></i>
-  </button>
-
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
